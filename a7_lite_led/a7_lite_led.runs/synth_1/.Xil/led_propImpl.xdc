@@ -1,0 +1,7 @@
+set_property SRC_FILE_INFO {cfile:/home/tsymbalenko-dn/test_vivado/a7_lite_led/a7_lite_led.srcs/constrs_1/new/top_pin.xdc rfile:../../../a7_lite_led.srcs/constrs_1/new/top_pin.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:1 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN J19 [get_ports clk]
+set_property src_info {type:XDC file:1 line:2 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN L18 [get_ports rst_n]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN N18 [get_ports o_led]
